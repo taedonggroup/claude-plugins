@@ -1,0 +1,12 @@
+{
+  "name": "claude-md-management",
+  "version": "1.0.0",
+  "description": "CLAUDE.md 파일 관리 및 개선 — TEDONG 30점 루브릭 + Identity Anchor + 60-30-10 + L1~L5 자율 등급 통합",
+  "author": {
+    "name": "TEDONG",
+    "url": "https://github.com/taedonggroup"
+  },
+  "repository": "https://github.com/taedonggroup/claude-plugins",
+  "license": "MIT",
+  "keywords": ["claude-md", "documentation", "tedong-standard", "audit"]
+}

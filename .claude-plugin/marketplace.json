@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "taedong-claude-plugins",
+  "description": "TEDONG 표준 Claude Code 플러그인 마켓플레이스. claude-md-management 외 향후 자체 스킬·커맨드 자산화.",
+  "owner": {
+    "name": "TEDONG",
+    "email": "taedong_group@taedong.ai.kr"
+  },
+  "plugins": [
+    {
+      "name": "claude-md-management",
+      "description": "CLAUDE.md 파일 품질 자동 평가/생성/업데이트. TEDONG 30점 루브릭(정체성/운영/디자인/기술/CS/AI협업) 기반. /audit-claude-md, /init-claude-md, /update-claude-md 슬래시 커맨드 제공.",
+      "author": {
+        "name": "TEDONG"
+      },
+      "category": "documentation",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/taedonggroup/claude-plugins.git",
+        "path": "plugins/claude-md-management",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/taedonggroup/claude-plugins"
+    }
+  ]
+}
